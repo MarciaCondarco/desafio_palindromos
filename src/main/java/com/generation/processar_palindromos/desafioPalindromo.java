@@ -12,12 +12,17 @@ public class desafioPalindromo {
 		System.out.println("Digite uma palavra: ");
 		palavra = leia.nextLine();
 		
-		StringBuilder invertida = new StringBuilder(palavra);
-		invertida.reverse();
+		String invertida= new StringBuilder(palavra).reverse().toString(); 
+		
+		if(palavra.equals(invertida)) {
+			System.out.println("é um palindromo!!!");
+		}else {
+			System.out.println("Neehhh, não é um palindromo");			
+		}
+		
+		leia.close();;
 		
 		
-		System.out.println(invertida);
-
 	}
 
 }
